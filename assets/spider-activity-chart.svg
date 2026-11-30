@@ -43,7 +43,7 @@
         <g transform="translate(0, 82)">
             <circle cx="5" cy="5" r="4" fill="#ffeb3b" />
             <text x="18" y="9" fill="#9f9f9f" font-size="13px">Contributed Repos:</text>
-            <text x="155" y="9" fill="#ffffff" font-size="13px" font-weight="600">20</text>
+            <text x="155" y="9" fill="#ffffff" font-size="13px" font-weight="600">19</text>
         </g>
         <!-- Code Reviews -->
         <g transform="translate(0, 106)">
@@ -88,7 +88,7 @@
         </text>
         
         <text x="536.4" y="180.3" text-anchor="start" fill="#ffb74d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11px" font-weight="600">
-            Contributed (20)
+            Contributed (19)
         </text>
         
         <text x="433.6" y="180.3" text-anchor="end" fill="#ffb74d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11px" font-weight="600">
